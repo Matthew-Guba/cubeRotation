@@ -49,7 +49,7 @@ cubeRotation/
 
 ```bash
 # Клонируем репозиторий
-git clone https://github.com/yourname/cubeRotation.git
+git clone https://github.com/Matthew-Guba/cubeRotation.git
 cd cubeRotation/cube
 
 # Сборка с помощью g++
@@ -82,18 +82,3 @@ g++ -std=c++17 -O2 -Wall -Wextra -o cube main.cpp -pthread
    - проекция всех 8 вершин куба,
    - отрисовка ребер (в данном упрощённом примере – только точки),
    - вывод буфера и небольшая задержка (`std::this_thread::sleep_for`).
-
-## Вклад в проект
-
-1. Сделайте форк репозитория.
-2. Создайте ветку для новой фичи: `git checkout -b feature/your-feature`.
-3. Внесите изменения, убедитесь, что проект собирается без ошибок.
-4. Откройте Pull Request с описанием изменений.
-
-## Лицензия
-
-Этот проект распространяется под лицензией **MIT**. См. файл `LICENSE` в корне репозитория.
-
----
-
-*Happy coding!*
